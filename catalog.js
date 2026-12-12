@@ -204,5 +204,14 @@ window.DEPOP_ITEMS = [
     "tag": "streetwear",
     "searchTags": "asspizza babbit 730 eevee pokemon grey graphic shirt t-shirt tee long sleeve",
     "size": "L"
+  },
+  {
+    "title": "Black Baggy Denim Jeans",
+    "url": "https://www.depop.com/products/40v0super-black-baggy-denim-jeans-with-11d3/",
+    "img": "images/inventory/depop-40v0super-black-baggy-denim-jeans-with-11d3.jpg",
+    "price": 45.63,
+    "tag": "denim",
+    "searchTags": "black baggy denim jeans pants trousers bottoms",
+    "size": "32\""
   }
 ];
