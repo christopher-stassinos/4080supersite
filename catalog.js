@@ -5,7 +5,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080s7per-lurking-class-windbreaker-jacket-size-ce0e.jpg",
     "price": 84.5,
     "tag": "streetwear",
-    "searchTags": "lurking class windbreaker jacket coat outerwear"
+    "searchTags": "lurking class windbreaker jacket coat outerwear",
+    "size": "L"
   },
   {
     "title": "Black Columbia Rain Jacket",
@@ -13,7 +14,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-an9nproxy-black-columbia-rain-jacket-size-a630.jpg",
     "price": 32.5,
     "tag": "streetwear",
-    "searchTags": "columbia rain jacket coat outerwear black"
+    "searchTags": "columbia rain jacket coat outerwear black",
+    "size": "L"
   },
   {
     "title": "Green 7-Eleven Work Jacket",
@@ -21,7 +23,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-anznproxy-green-7-eleven-work-jacket-size-34c1.jpg",
     "price": 66.69,
     "tag": "streetwear",
-    "searchTags": "7 eleven seven eleven work jacket coat outerwear green"
+    "searchTags": "7 eleven seven eleven work jacket coat outerwear green",
+    "size": "M"
   },
   {
     "title": "Black Embroidered Revenge-Style Jeans",
@@ -29,7 +32,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-b404.jpg",
     "price": 45,
     "tag": "denim",
-    "searchTags": "black jeans embroidered streetwear denim revenge straight leg waist 32"
+    "searchTags": "black jeans embroidered streetwear denim revenge straight leg waist 32",
+    "size": "32\""
   },
   {
     "title": "Cream Graphic Tee",
@@ -37,7 +41,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4608.jpg",
     "price": 30,
     "tag": "streetwear",
-    "searchTags": "shirt t-shirt tee cream tan small"
+    "searchTags": "shirt t-shirt tee cream tan small",
+    "size": "S"
   },
   {
     "title": "FTP Repeated Letter Face Covering",
@@ -53,7 +58,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-40a0super-navy-polo-ralph-lauren-shirt-d5ba.jpg",
     "price": 40,
     "tag": "streetwear",
-    "searchTags": "polo shirt ralph lauren navy tops menswear"
+    "searchTags": "polo shirt ralph lauren navy tops menswear",
+    "size": "M"
   },
   {
     "title": "Christian Louboutin Louis Junior Spikes",
@@ -61,7 +67,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-40z0super-christian-louboutin-louis-junior-spikes-8ad7.jpg",
     "price": 235,
     "tag": "sneakers",
-    "searchTags": "christian louboutin louis junior spikes designer suede shoes sneakers footwear"
+    "searchTags": "christian louboutin louis junior spikes designer suede shoes sneakers footwear",
+    "size": "US 9"
   },
   {
     "title": "Pumas UNAM Soccer Jersey",
@@ -69,7 +76,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-anonprmxy-pumas-unam-soccer-jersey-size-3fe4.jpg",
     "price": 45.5,
     "tag": "streetwear",
-    "searchTags": "shirt jersey soccer football sports pumas unam"
+    "searchTags": "shirt jersey soccer football sports pumas unam",
+    "size": "L"
   },
   {
     "title": "Black FTP FTC Anorak Jacket",
@@ -77,15 +85,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-anonyroxy-black-ftp-ftc-anorak-jacket-36d2.jpg",
     "price": 84.24,
     "tag": "streetwear",
-    "searchTags": "ftp ftc anorak jacket coat outerwear black"
-  },
-  {
-    "title": "Skepta x Nike Air Max Tailwind V Bloody Chrome",
-    "url": "https://www.depop.com/products/4080sjper-skepta-x-nike-air-max-70a2/",
-    "img": "images/inventory/depop-4080sjper-skepta-x-nike-air-max-70a2.jpg",
-    "price": 390,
-    "tag": "sneakers",
-    "searchTags": "nike skepta air max tailwind sneakers shoes footwear CU1706-001"
+    "searchTags": "ftp ftc anorak jacket coat outerwear black",
+    "size": "S"
   },
   {
     "title": "Osiris D3 2001 Binary Code",
@@ -93,7 +94,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4h80super-osiris-d3-2001-binary-code-c768.jpg",
     "price": 325,
     "tag": "sneakers",
-    "searchTags": "osiris d3 skate shoes sneakers y2k binary black neon green"
+    "searchTags": "osiris d3 skate shoes sneakers y2k binary black neon green",
+    "size": "US 9"
   },
   {
     "title": "Nike x UNDERCOVER Air Force 1 Grey Fog",
@@ -101,7 +103,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080sgper-nike-x-undercover-air-force-10f1.jpg",
     "price": 84.5,
     "tag": "sneakers",
-    "searchTags": "nike undercover air force 1 sneakers shoes gore tex footwear"
+    "searchTags": "nike undercover air force 1 sneakers shoes gore tex footwear",
+    "size": "US 9"
   },
   {
     "title": "Adidas Ozrah Black / Silver",
@@ -109,7 +112,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080skper-adidas-ozrah-black-silver-0ca7.jpg",
     "price": 169,
     "tag": "sneakers",
-    "searchTags": "adidas ozrah adiprene sneakers shoes footwear GV1130"
+    "searchTags": "adidas ozrah adiprene sneakers shoes footwear GV1130",
+    "size": "US 9.5"
   },
   {
     "title": "Nike Air Max 97 Halloween Slime",
@@ -117,7 +121,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-40r0super-nike-air-max-97-halloween-7535.jpg",
     "price": 273,
     "tag": "sneakers",
-    "searchTags": "nike air max 97 sneakers shoes footwear halloween slime DC1500-001"
+    "searchTags": "nike air max 97 sneakers shoes footwear halloween slime DC1500-001",
+    "size": "US 9"
   },
   {
     "title": "Burgundy Striped Polo Ralph Lauren",
@@ -125,7 +130,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4030super-burgundy-striped-polo-ralph-lauren-2ffa.jpg",
     "price": 71.5,
     "tag": "streetwear",
-    "searchTags": "polo shirt ralph lauren striped burgundy tops menswear"
+    "searchTags": "polo shirt ralph lauren striped burgundy tops menswear",
+    "size": "M"
   },
   {
     "title": "Bape Star Pattern Zip Hoodie",
@@ -133,7 +139,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080sumer-bape-brown-and-beige-star-6a73.jpg",
     "price": 292.5,
     "tag": "streetwear",
-    "searchTags": "bape hoodie sweatshirt zip hoodie brown beige star tops"
+    "searchTags": "bape hoodie sweatshirt zip hoodie brown beige star tops",
+    "size": "L"
   },
   {
     "title": "Goth Money 1/1 Colorblock Zip Hoodie",
@@ -141,7 +148,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4090super-11-rare-goth-money-orange-3b46.jpg",
     "price": 845,
     "tag": "streetwear",
-    "searchTags": "rare goth money orange grey colorblock zip hoodie sweatshirt"
+    "searchTags": "rare goth money orange grey colorblock zip hoodie sweatshirt",
+    "size": "L"
   },
   {
     "title": "White DONG FENG Five Founder Tee",
@@ -149,7 +157,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-40c0super-dong-feng-five-founder-tee-11b9.jpg",
     "price": 325,
     "tag": "streetwear",
-    "searchTags": "this machine loves me dong feng graphic shirt t-shirt tee white"
+    "searchTags": "this machine loves me dong feng graphic shirt t-shirt tee white",
+    "size": "XL"
   },
   {
     "title": "Maroon Vault Boy 730 Pocket Tee",
@@ -157,7 +166,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080suder-maroon-vault-boy-730-pocket-8588.jpg",
     "price": 58.5,
     "tag": "streetwear",
-    "searchTags": "maroon vault boy fallout 730 pocket tee shirt t-shirt"
+    "searchTags": "maroon vault boy fallout 730 pocket tee shirt t-shirt",
+    "size": "L"
   },
   {
     "title": "Polo Ralph Lauren Sullivan Slim Jeans",
@@ -165,7 +175,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080supep-polo-ralph-lauren-jeans-mens-a2ce.jpg",
     "price": 58.5,
     "tag": "denim",
-    "searchTags": "polo ralph lauren sullivan slim dark wash denim jeans pants trousers"
+    "searchTags": "polo ralph lauren sullivan slim dark wash denim jeans pants trousers",
+    "size": "30\""
   },
   {
     "title": "When Doves Cry Embroidered Hoodie",
@@ -173,7 +184,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080suner-when-doves-cry-black-embroidered-b1b0.jpg",
     "price": 214.5,
     "tag": "streetwear",
-    "searchTags": "goth money ftp black embroidered hoodie sweatshirt"
+    "searchTags": "goth money ftp black embroidered hoodie sweatshirt",
+    "size": "L"
   },
   {
     "title": "Dark Wash Contoured-Seam Jeans",
@@ -181,7 +193,8 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080supem-dark-wash-jeans-with-contoured-718a.jpg",
     "price": 45.63,
     "tag": "denim",
-    "searchTags": "denim jeans pants trousers dark wash bottoms"
+    "searchTags": "denim jeans pants trousers dark wash bottoms",
+    "size": "34\""
   },
   {
     "title": "ASSPIZZA/BABBIT 730 Eevee Long Sleeve",
@@ -189,6 +202,7 @@ window.DEPOP_ITEMS = [
     "img": "images/inventory/depop-4080supea-asspizzababbit-730-grey-eevee-graphic-fe23.jpg",
     "price": 84.5,
     "tag": "streetwear",
-    "searchTags": "asspizza babbit 730 eevee pokemon grey graphic shirt t-shirt tee long sleeve"
+    "searchTags": "asspizza babbit 730 eevee pokemon grey graphic shirt t-shirt tee long sleeve",
+    "size": "L"
   }
 ];

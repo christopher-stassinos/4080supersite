@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="23" height="27" viewBox="0 0 23 27">
+<defs>
+<linearGradient id="metal" x1="0" y1="0" x2="1" y2=".7">
+<stop stop-color="#ffffff"/><stop offset=".45" stop-color="#d1deed"/><stop offset="1" stop-color="#889fb8"/>
+</linearGradient>
+<path id="tip" d="M2 2L20 14L12 15L16 23L12 25L8 16L2 22Z"/>
+</defs>
+<use href="#tip" fill="#fff" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
+<use href="#tip" fill="url(#metal)" stroke="#0b1420" stroke-width="1.65" stroke-linejoin="round"/>
+<path d="M4 5L17 13L10 14L14.6 22.6L13 23.4Z" fill="#526982"/>
+<path d="M4 5L9 14L4 19Z" fill="#fff" opacity=".8"/>
+</svg>
