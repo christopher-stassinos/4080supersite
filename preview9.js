@@ -51,7 +51,6 @@ function card(item) {
   };
   return node;
 }
-let limit = 12;
 function render() {
   const tag = category();
   $('#crumb').textContent=tag==='all'?'Shop all':tag;
@@ -66,13 +65,12 @@ function render() {
   count.textContent = results.length;
   $('#heading').append(count);
   $('#qty').textContent = saved.size;
-  grid.replaceChildren(...results.slice(0,limit).map(card));
-  $('#more').hidden = limit>=results.length;
+  grid.replaceChildren(...results.map(card));
   $('#empty').hidden = !!results.length;
   $('#empty h3').textContent = tag==='direct'?'The first direct drop is coming soon.':tag==='saved'&&!saved.size?'Tap a heart to save an item.':'No matching listings.';
   sort.disabled = !results.length;
 }
-function refresh(){limit=12;render()}
+function refresh(){render()}
 let lastCategory = category();
 window.onhashchange = () => {
   if (category() !== lastCategory) query.value="";
@@ -85,7 +83,6 @@ query.oninput = () => {
   refresh();
 };
 sort.onchange = refresh;
-$('#more').onclick = () => {limit+=12;render()};
 $('#reset').onclick = () => {query.value='';location.hash='all';refresh()};
 const views = document.querySelectorAll('.layout button');
 views.forEach((button,i)=>button.onclick=()=>{
